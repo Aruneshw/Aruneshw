@@ -1,6 +1,6 @@
 {
   "username": "Aruneshw",
-  "generated_at": "2026-12-25T08:00:23Z",
+  "generated_at": "2026-12-25T15:37:59Z",
   "source": "https://api.github.com/users/Aruneshw",
   "public_repos": 44,
   "followers": 6,
@@ -48,7 +48,7 @@
       "stars": 0,
       "forks": 0,
       "url": "https://github.com/Aruneshw/Aruneshw",
-      "pushed_at": "2026-12-25T01:25:21Z",
+      "pushed_at": "2026-12-25T08:00:25Z",
       "archived": false,
       "fork": false
     },
@@ -99,11 +99,11 @@
     "caterpiller": {
       "name": "caterpiller",
       "description": null,
-      "language": null,
+      "language": "Python",
       "stars": 0,
       "forks": 0,
       "url": "https://github.com/Aruneshw/caterpiller",
-      "pushed_at": "2026-12-24T12:31:08Z",
+      "pushed_at": "2026-12-25T13:55:47Z",
       "archived": false,
       "fork": false
     },
