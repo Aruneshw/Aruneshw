@@ -1,8 +1,8 @@
 {
   "username": "Aruneshw",
-  "generated_at": "2026-12-28T05:57:58Z",
+  "generated_at": "2026-12-28T16:16:46Z",
   "source": "https://api.github.com/users/Aruneshw",
-  "public_repos": 44,
+  "public_repos": 45,
   "followers": 6,
   "following": 3,
   "total_stars": 4,
@@ -48,7 +48,7 @@
       "stars": 0,
       "forks": 0,
       "url": "https://github.com/Aruneshw/Aruneshw",
-      "pushed_at": "2026-12-27T23:59:59Z",
+      "pushed_at": "2026-12-28T05:58:00Z",
       "archived": false,
       "fork": false
     },
@@ -480,6 +480,17 @@
       "pushed_at": "2026-11-07T09:44:18Z",
       "archived": false,
       "fork": false
+    },
+    "yolo26": {
+      "name": "yolo26",
+      "description": "Ultralytics YOLO26 quickstart for detection, instance and semantic segmentation, depth estimation, classification, pose, OBB, and tracking.",
+      "language": null,
+      "stars": 0,
+      "forks": 0,
+      "url": "https://github.com/Aruneshw/yolo26",
+      "pushed_at": "2026-12-13T21:41:38Z",
+      "archived": false,
+      "fork": true
     },
     "Zero_Gravity": {
       "name": "Zero_Gravity",
